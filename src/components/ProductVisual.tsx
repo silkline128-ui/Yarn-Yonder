@@ -94,6 +94,7 @@ export function ProductVisual({ product, className = '' }: ProductVisualProps) {
   const [imgFailed, setImgFailed] = useState(false);
 
   if (product.image && !imgFailed) {
+    const isContain = product.imageFit === 'contain';
     return (
       <div className={`relative aspect-[4/3] w-full overflow-hidden bg-[#EFF2F0] ${className}`}>
         <img
@@ -102,7 +103,8 @@ export function ProductVisual({ product, className = '' }: ProductVisualProps) {
           referrerPolicy="no-referrer"
           loading="lazy"
           onError={() => setImgFailed(true)}
-          className="w-full h-full object-cover object-center transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+          style={product.imagePosition ? { objectPosition: product.imagePosition } : undefined}
+          className={`w-full h-full ${isContain ? 'object-contain py-1.5' : 'object-cover object-center'} transition-transform duration-300 ease-out group-hover:scale-[1.03]`}
         />
       </div>
     );

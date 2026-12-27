@@ -61,6 +61,8 @@ export interface Product {
   optionLabel: string;
   image?: string;
   imageAlt?: string;
+  imageFit?: 'cover' | 'contain';
+  imagePosition?: string;
   specVisual?: SpecCardVisual;
 }
 
