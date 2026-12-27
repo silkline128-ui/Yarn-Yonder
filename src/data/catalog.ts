@@ -80,8 +80,8 @@ export const PRODUCTS: Product[] = [
     season: 'Year-Round',
     paletteId: 'sun-baked-clay',
     availability: 'Ready to Ship',
-    priceUsd: 24,
-    pricePkr: 6600,
+    priceUsd: 8,
+    pricePkr: 2200,
     shortDescription:
       'Everlasting handmade bouquet of sunflowers, blush and cream tulips, and soft roses wrapped in linen kraft paper.',
     story:
@@ -109,8 +109,8 @@ export const PRODUCTS: Product[] = [
     season: 'Year-Round',
     paletteId: 'frosted-sage',
     availability: 'Ready to Ship',
-    priceUsd: 14,
-    pricePkr: 3800,
+    priceUsd: 4.5,
+    pricePkr: 1200,
     shortDescription:
       'Compact handmade sunflower and trailing succulent plants weighted neatly for car dashboards, desks, and gifting.',
     story:
@@ -138,8 +138,8 @@ export const PRODUCTS: Product[] = [
     season: SeasonFilter.SpringSummer,
     paletteId: 'patina-blue',
     availability: 'Ready to Ship',
-    priceUsd: 46,
-    pricePkr: 12800,
+    priceUsd: 12.5,
+    pricePkr: 3500,
     shortDescription:
       'Structured cotton granny square bag lined in organic linen with a wide shoulder strap and brushed zipper.',
     story:
@@ -167,8 +167,8 @@ export const PRODUCTS: Product[] = [
     season: 'Year-Round',
     paletteId: 'patina-blue',
     availability: 'Ready to Ship',
-    priceUsd: 22,
-    pricePkr: 6000,
+    priceUsd: 5.5,
+    pricePkr: 1500,
     shortDescription:
       'Crossbody cotton mobile pouch with wooden button paired with a snug AirPods cover and antique brass clip.',
     story:
@@ -196,8 +196,8 @@ export const PRODUCTS: Product[] = [
     season: 'Year-Round',
     paletteId: 'frosted-sage',
     availability: 'Ready to Ship',
-    priceUsd: 11,
-    pricePkr: 3000,
+    priceUsd: 2.5,
+    pricePkr: 650,
     shortDescription:
       'Handmade mini teddy bears, octopus charms, fruits, and custom cute characters with antique brass clasps.',
     story:
@@ -225,8 +225,8 @@ export const PRODUCTS: Product[] = [
     season: 'Year-Round',
     paletteId: 'cloud-dancer',
     availability: 'Made to Order',
-    priceUsd: 36,
-    pricePkr: 9800,
+    priceUsd: 10,
+    pricePkr: 2800,
     shortDescription:
       'Delicate cloud white lace table runner, scalloped coasters, and woven wall hanging for warm, calm interiors.',
     story:
@@ -254,8 +254,8 @@ export const PRODUCTS: Product[] = [
     season: SeasonFilter.FallWinter,
     paletteId: 'sun-baked-clay',
     availability: 'Limited Run',
-    priceUsd: 38,
-    pricePkr: 10500,
+    priceUsd: 9.5,
+    pricePkr: 2600,
     shortDescription:
       'Three-dimensional bobble stitch cushion cover crafted in heavy matte cotton with a neat wooden-button back.',
     story:
@@ -283,8 +283,8 @@ export const PRODUCTS: Product[] = [
     season: SeasonFilter.FallWinter,
     paletteId: 'cloud-dancer',
     availability: 'Made to Order',
-    priceUsd: 98,
-    pricePkr: 27200,
+    priceUsd: 23.5,
+    pricePkr: 6500,
     shortDescription:
       'Drop-shoulder openwork cardigan crafted in soft merino-blend wool with turned wooden buttons.',
     story:
@@ -312,8 +312,8 @@ export const PRODUCTS: Product[] = [
     season: SeasonFilter.FallWinter,
     paletteId: 'patina-blue',
     availability: 'Made to Order',
-    priceUsd: 32,
-    pricePkr: 8900,
+    priceUsd: 8.5,
+    pricePkr: 2400,
     shortDescription:
       'Ultra-soft baby shoes and ribbed cap set alongside cozy handmade wool shawls and mufflers for winter gifting.',
     story:
@@ -439,7 +439,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     date: 'December 2026',
     quote:
-      'Finally a granny square bag that feels calm and minimal instead of loud. Paying in PKR with Cash on Delivery and confirming the strap drop on WhatsApp gave me total peace of mind.',
+      'Finally a granny square bag that feels calm and minimal instead of loud. Paying in PKR by bank transfer and confirming the strap drop on WhatsApp gave me total peace of mind.',
   },
   {
     id: 'rev-4',

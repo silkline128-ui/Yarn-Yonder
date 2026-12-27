@@ -8,7 +8,6 @@ interface NavbarProps {
 
 const NAV_LINKS = [
   { href: '#shop', label: 'Shop' },
-  { href: '#palettes', label: 'Palettes' },
   { href: '#gallery', label: 'Gallery' },
   { href: '#reviews', label: 'Reviews' },
   { href: '#custom', label: 'Custom' },

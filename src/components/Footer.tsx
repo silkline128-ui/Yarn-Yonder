@@ -20,9 +20,6 @@ export function Footer() {
             <a href="#shop" className="hover:text-[#1F2421] transition-colors whitespace-nowrap">
               Shop
             </a>
-            <a href="#palettes" className="hover:text-[#1F2421] transition-colors whitespace-nowrap">
-              Palettes
-            </a>
             <a href="#gallery" className="hover:text-[#1F2421] transition-colors whitespace-nowrap">
               Gallery
             </a>

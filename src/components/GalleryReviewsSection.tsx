@@ -48,7 +48,7 @@ export function GalleryReviewsSection() {
 
   return (
     <>
-      <section id="gallery" className="py-20 sm:py-24 border-t border-[#E2E6E3]">
+      <section id="gallery" className="py-20 sm:py-24 border-t border-[#E2E6E3] bg-[#FFFFFF]">
         <div className="max-w-6xl mx-auto px-5 sm:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div className="max-w-xl space-y-3">
@@ -83,7 +83,7 @@ export function GalleryReviewsSection() {
               return (
                 <article
                   key={item.id}
-                  className="group flex flex-col bg-[#FFFFFF] border border-[#E2E6E3] rounded-lg overflow-hidden"
+                  className="group flex flex-col bg-[#F7F8F7] border border-[#E2E6E3] rounded-lg overflow-hidden"
                 >
                   <button
                     type="button"
@@ -141,7 +141,7 @@ export function GalleryReviewsSection() {
         </div>
       </section>
 
-      <section id="reviews" className="py-20 sm:py-24 border-t border-[#E2E6E3] bg-[#FFFFFF]">
+      <section id="reviews" className="py-20 sm:py-24 border-t border-[#E2E6E3] bg-[#F7F8F7]">
         <div className="max-w-6xl mx-auto px-5 sm:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div className="max-w-xl space-y-3">
@@ -169,7 +169,7 @@ export function GalleryReviewsSection() {
             {CUSTOMER_REVIEWS.map((review) => (
               <figure
                 key={review.id}
-                className="flex flex-col h-full p-6 sm:p-7 rounded-lg bg-[#F7F8F7] border border-[#E2E6E3]"
+                className="flex flex-col h-full p-6 sm:p-7 rounded-lg bg-[#FFFFFF] border border-[#E2E6E3]"
               >
                 <div
                   className="flex items-center gap-0.5 text-[#355C68] mb-4"

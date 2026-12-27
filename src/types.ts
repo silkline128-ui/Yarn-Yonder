@@ -19,7 +19,6 @@ export enum SeasonFilter {
 }
 
 export enum PaymentMethod {
-  CashOnDelivery = 'Cash on Delivery (Pakistan)',
   BankTransfer = 'Local Bank Transfer (PKR)',
   InternationalTransfer = 'International Bank / Wise (USD)',
 }

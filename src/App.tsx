@@ -4,21 +4,19 @@ import { CartDrawer } from './components/CartDrawer';
 import { Footer } from './components/Footer';
 import { GalleryReviewsSection } from './components/GalleryReviewsSection';
 import { Navbar } from './components/Navbar';
-import { PaletteSection } from './components/PaletteSection';
 import { ProductCard } from './components/ProductCard';
 import { ProductDetailModal } from './components/ProductDetailModal';
-import { COLOR_PALETTES, HERO_MEDIA, PRODUCTS } from './data/catalog';
+import { HERO_MEDIA, PRODUCTS } from './data/catalog';
 import {
   CartItem,
   Colorway,
   Currency,
-  PaletteId,
   Product,
   ProductCategory,
   SeasonFilter,
 } from './types';
 
-const STORAGE_BAG_KEY = 'yarn_yonder_bag_v2';
+const STORAGE_BAG_KEY = 'yarn_yonder_bag_v3';
 const STORAGE_CURRENCY_KEY = 'yarn_yonder_currency_v1';
 
 function loadInitialBag(): CartItem[] {
@@ -52,7 +50,6 @@ export default function App() {
 
   const [category, setCategory] = useState<ProductCategory>(ProductCategory.All);
   const [season, setSeason] = useState<SeasonFilter>(SeasonFilter.All);
-  const [activePaletteId, setActivePaletteId] = useState<PaletteId | null>(null);
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [toastText, setToastText] = useState<string | null>(null);
 
@@ -99,17 +96,9 @@ export default function App() {
       ) {
         return false;
       }
-      if (activePaletteId && product.paletteId !== activePaletteId) {
-        return false;
-      }
       return true;
     });
-  }, [category, season, activePaletteId]);
-
-  const activePalette = useMemo(
-    () => COLOR_PALETTES.find((p) => p.id === activePaletteId) || null,
-    [activePaletteId],
-  );
+  }, [category, season]);
 
   const handleAddToBag = (product: Product, colorway: Colorway, option: string) => {
     const key = `${product.id}::${colorway.name}::${option}`;
@@ -159,7 +148,6 @@ export default function App() {
   const handleClearFilters = () => {
     setCategory(ProductCategory.All);
     setSeason(SeasonFilter.All);
-    setActivePaletteId(null);
   };
 
   return (
@@ -167,7 +155,7 @@ export default function App() {
       {bannerVisible && (
         <div className="bg-[#355C68] text-white text-xs h-9 px-4 flex items-center justify-center relative">
           <p className="truncate pr-7">
-            2026 Cloud Dancer &amp; Patina Blue Edit · Cash on Delivery in Pakistan &amp; worldwide USD shipping
+            2026 Handmade Collection · Bank Transfer (PKR) &amp; International Wise / Bank Transfer (USD)
           </p>
           <button
             type="button"
@@ -209,10 +197,10 @@ export default function App() {
                 </a>
 
                 <a
-                  href="#palettes"
+                  href="#gallery"
                   className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1F2421] hover:text-[#355C68] underline underline-offset-4 transition-colors whitespace-nowrap"
                 >
-                  <span>2026 Palettes</span>
+                  <span>View Gallery</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
               </div>
@@ -250,7 +238,7 @@ export default function App() {
             </div>
             <div>
               <p className="font-semibold text-[#1F2421]">PKR &amp; USD Pricing</p>
-              <p className="text-xs text-[#5B645F] mt-1">COD in Pakistan · Global shipping</p>
+              <p className="text-xs text-[#5B645F] mt-1">Bank Transfer &amp; Wise payments</p>
             </div>
             <div>
               <p className="font-semibold text-[#1F2421]">Direct WhatsApp Order</p>
@@ -344,17 +332,6 @@ export default function App() {
                       );
                     })}
                   </div>
-
-                  {activePalette && (
-                    <button
-                      type="button"
-                      onClick={() => setActivePaletteId(null)}
-                      className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 text-xs font-medium text-[#1F2421] bg-[#FFFFFF] border border-[#355C68] rounded-md hover:bg-[#EFF2F0] transition-colors whitespace-nowrap"
-                    >
-                      <span>Palette: {activePalette.title}</span>
-                      <X className="w-3.5 h-3.5 text-[#355C68]" aria-hidden="true" />
-                    </button>
-                  )}
                 </div>
               </div>
             </div>
@@ -377,7 +354,7 @@ export default function App() {
                   No pieces match those filters
                 </h3>
                 <p className="text-sm text-[#5B645F] max-w-md mx-auto">
-                  Try widening your season or palette selection to explore the full 2026 collection.
+                  Try widening your category or season selection to explore all handmade items.
                 </p>
                 <button
                   type="button"
@@ -390,11 +367,6 @@ export default function App() {
             )}
           </div>
         </section>
-
-        <PaletteSection
-          activePaletteId={activePaletteId}
-          onSelectPalette={setActivePaletteId}
-        />
 
         <GalleryReviewsSection />
       </main>

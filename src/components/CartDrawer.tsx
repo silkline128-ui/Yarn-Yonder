@@ -30,7 +30,7 @@ interface CartDrawerProps {
 const INITIAL_FORM: CheckoutFormState = {
   fullName: '',
   cityAndCountry: '',
-  paymentMethod: PaymentMethod.CashOnDelivery,
+  paymentMethod: PaymentMethod.BankTransfer,
   notes: '',
 };
 
