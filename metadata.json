@@ -1,0 +1,6 @@
+{
+  "name": "Yarn & Yonder",
+  "description": "Scandinavian artisan online store for handmade crochet flower bouquets, potted plants, bags and pouches, amigurumi keychains, home decor, and winter apparel with dual PKR/USD pricing and WhatsApp checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
